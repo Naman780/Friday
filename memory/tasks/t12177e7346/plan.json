@@ -1,0 +1,64 @@
+{
+ "goal": "Summarize in detail all capabilities of JARVIS based on tool descriptions, providing detailed actionable prompts and user request examples for each capability.",
+ "language": "English",
+ "complete": "A detailed summary of all JARVIS capabilities based on tool descriptions, including specific functions (web search, web page fetching, image viewing, background execution), detailed actionable prompts for each function, examples of user request phrasings, and operational guidelines/limitations.",
+ "subqs": [
+  {
+   "id": 1,
+   "q": "What tools and core capabilities are defined for JARVIS?",
+   "queries": [
+    "JARVIS AI assistant tool capabilities",
+    "JARVIS background assistant tools web search fetch view image"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 2,
+   "q": "What are the exact parameter definitions, inputs, and operational rules for each tool?",
+   "queries": [
+    "web_search tool definition parameters",
+    "fetch_web_page tool definition parameters",
+    "view_image tool definition parameters"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 3,
+   "q": "How can actionable prompts be formulated for each tool function?",
+   "queries": [
+    "AI agent prompt engineering tool call instructions",
+    "actionable prompts for web search fetch image analysis"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  },
+  {
+   "id": 4,
+   "q": "What are realistic examples of user requests corresponding to each capability?",
+   "queries": [
+    "user request examples AI assistant search browse image analysis",
+    "sample user prompts for research assistant capabilities"
+   ],
+   "status": "pending",
+   "rounds": 0,
+   "summary": "",
+   "confidence": "",
+   "nudged": false,
+   "gap": false
+  }
+ ]
+}

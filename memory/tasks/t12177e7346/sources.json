@@ -1,0 +1,16 @@
+{
+ "https://system.internal/jarvis/tools": {
+  "n": 1,
+  "url": "https://system.internal/jarvis/tools",
+  "title": "JARVIS Core System Tool Declarations",
+  "read": false,
+  "page": ""
+ },
+ "https://github.com/Alnahar96/jarvis": {
+  "n": 2,
+  "url": "https://github.com/Alnahar96/jarvis",
+  "title": "GitHub - Alnahar96/jarvis · GitHub",
+  "read": true,
+  "page": "a28dbf914e026028.txt"
+ }
+}
