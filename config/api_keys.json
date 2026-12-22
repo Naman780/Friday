@@ -1,0 +1,61 @@
+{
+    "os_system": "windows",
+    "local_only": false,
+    "gemini_api_key": "AQ.Ab8RN6K-yq8dztSkAew0y_-z8XMbJZyY5yum10iCMRxgTHVWqA",
+    "voice_name": "Charon",
+    "assistant_name": "JARVIS",
+    "user_name": "",
+    "ui_color": "#ff3b5c",
+    "ui_look": {
+        "panels": "hud",
+        "motion": "full",
+        "backdrop": "grid",
+        "glow": 70,
+        "glass": 55,
+        "parallax": true,
+        "scanlines": true,
+        "boot": true,
+        "modules": {
+            "systems": true,
+            "windows": true,
+            "network": true,
+            "status": true,
+            "tasks": true
+        }
+    },
+    "lock_pin": {
+        "salt": "a7c25dd08cb03b445cc19f07700ed69a",
+        "hash": "a46b509d2d6f3f81113486248409b512bc9d5f2f81584c731e7ca3ac140c1674"
+    },
+    "providers": {
+        "creds": {
+            "whisper@local": {
+                "backend": "local",
+                "base_url": "",
+                "api_key": "",
+                "catalog": "local",
+                "model": "base",
+                "device": "cpu",
+                "language": "",
+                "download_root": ""
+            }
+        },
+        "mode": "gemini",
+        "pipeline": {
+            "stt": "whisper@local",
+            "llm": "",
+            "tts": ""
+        },
+        "sidecar": "",
+        "sidecar_first": false,
+        "coding": ""
+    },
+    "camera_index": 0,
+    "input_device": "",
+    "output_device": "",
+    "hud_style": "deck",
+    "wake_word_enabled": true,
+    "push_to_talk_enabled": false,
+    "morning_brief_enabled": true,
+    "weather_last_city": "Akhnoor"
+}
